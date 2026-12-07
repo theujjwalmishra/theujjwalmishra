@@ -13,9 +13,9 @@ I'm a 3rd-year B.Tech Computer Science & Engineering student at Sharda Universit
 
 ## Connect With Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/your-linkedin-handle)
+[![LinkedIn]([https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/your-linkedin-handle](https://www.linkedin.com/in/ujjwal-mishra-cse?utm_source=share_via&utm_content=profile&utm_medium=member_android))
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/theujjwalmishra)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your-email@example.com)
+[![Email](ujjwalllmishraaa@gmail.com)
 
 ---
 
